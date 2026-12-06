@@ -3189,6 +3189,36 @@ body.menu-open .m-menu nav a:nth-child(7) { transition-delay: 0.38s; }
     .section { padding: 70px 20px; }
     .hero { padding: 110px 22px 70px; }
   }
+
+  /* ---------- 프로그램 표 · 등록 안내 ---------- */
+  .program { margin-top: 24px; border-top: 1px solid var(--line-light); }
+  .prog-row {
+    display: grid; grid-template-columns: 150px 1fr 260px; gap: 24px; align-items: center;
+    padding: 20px 8px; border-bottom: 1px solid var(--line-light);
+  }
+  .prog-row.brk { padding: 12px 8px; color: rgba(250, 247, 241, 0.5); background: rgba(159, 232, 210, 0.03); }
+  .prog-row .pt { display: flex; flex-direction: column; font-family: var(--mono); }
+  .prog-row .time { font-size: 15px; letter-spacing: 0.02em; }
+  .prog-row .ses { font-size: 12px; font-weight: 600; letter-spacing: 0.08em; color: var(--coral); }
+  .prog-row .ptitle { font-size: clamp(17px, 1.8vw, 21px); font-weight: 700; letter-spacing: -0.01em; }
+  .prog-row.brk .ptitle { font-size: 15px; font-weight: 500; }
+  .prog-row .req {
+    display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 4px; vertical-align: 2px;
+    font-size: 12px; font-weight: 700; background: var(--mint); color: var(--deep-2);
+  }
+  .prog-row .psp b { display: block; font-size: 16px; }
+  .prog-row .psp small { font-size: 13px; color: rgba(250, 247, 241, 0.55); }
+  .reg-grid { margin-top: 24px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .reg-card { padding: 26px 24px; border: 1px solid var(--line-light); border-radius: 14px; background: rgba(159, 232, 210, 0.03); }
+  .reg-card .k { font-family: var(--mono); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--mint); margin-bottom: 10px; }
+  .reg-card p { font-size: 15.5px; }
+  .reg-card .note { margin-top: 8px; font-size: 13px; color: rgba(250, 247, 241, 0.55); }
+  .reg-card .btn-register { margin-top: 18px; }
+  @media (max-width: 760px) {
+    .prog-row { grid-template-columns: 1fr; gap: 6px; padding: 18px 4px; }
+    .prog-row .pt { flex-direction: row; gap: 10px; align-items: baseline; }
+    .reg-grid { grid-template-columns: 1fr; }
+  }
 </style>
 <style id="css-bylaws" data-view-css media="not all">
   :root {
@@ -3984,6 +4014,22 @@ body.menu-open .m-menu nav a:nth-child(7) { transition-delay: 0.38s; }
     <div class="acc-panel conf-timeline" id="confTimeline">
       <div class="conf-tl-head">역대 종합학술대회 · 최근순</div>
       <div class="conf-item">
+        <div class="conf-year">2026</div>
+        <div class="conf-body">
+          <h4>AI 이전부터 AI 이후까지, 서로 다른 성공 방식</h4>
+          <p class="conf-meta">2026. 11. 22 · 서울성모병원 대강당(지하 1층) · <a href="#/conf2026">자세히 보기 →</a></p>
+          <ul class="conf-talks">
+            <li>황진섭 변호사(법무법인 대련) — 치과의사의 의료윤리와 의료분쟁 예방 (필수)</li>
+            <li>김상완 원장(삼아이치과의원 대표원장) — AI가 돌려준 시간, 우리는 무엇을 할 것인가</li>
+            <li>김경수 원장(김경수치과) — 원장님 치과에는 AI 직원이 몇 명인가요?</li>
+            <li>류성훈 원장(밸런스치과 대표원장) — AI를 활용한 미래형 치과 운영 시스템</li>
+            <li>옥용주 원장(내이처럼치과 대표원장) — AI 시대, 직원을 대체하지 말고 에이전트로</li>
+            <li>이정우 병원장(시카고치과병원) — AI 시대, 기술보다 중요한 것은 사람 경영</li>
+            <li>QI 경진대회 개최 · 치과의사 보수교육 4점(필수 2점 포함) · 치과위생사 보수교육 2점</li>
+          </ul>
+        </div>
+      </div>
+      <div class="conf-item">
         <div class="conf-year">2025</div>
         <div class="conf-body">
           <h4>디지털 전환의 시대, 치과 경영의 미래를 조망하다</h4>
@@ -4579,6 +4625,22 @@ body.menu-open .m-menu nav a:nth-child(7) { transition-delay: 0.38s; }
     <div class="acc-panel conf-timeline" id="confTimeline">
     <div class="conf-tl-head">역대 종합학술대회 · 최근순</div>
     <div class="conf-item">
+      <div class="conf-year">2026</div>
+      <div class="conf-body">
+        <h4>AI 이전부터 AI 이후까지, 서로 다른 성공 방식</h4>
+        <p class="conf-meta">2026. 11. 22 · 서울성모병원 대강당 · <a href="#/conf2026">자세히 →</a></p>
+        <ul class="conf-talks">
+          <li>황진섭 변호사 — 치과의사의 의료윤리와 의료분쟁 예방</li>
+          <li>김상완 원장 — AI가 돌려준 시간, 우리는 무엇을 할 것인가</li>
+          <li>김경수 원장 — 원장님 치과에는 AI 직원이 몇 명인가요?</li>
+          <li>류성훈 원장 — AI를 활용한 미래형 치과 운영 시스템</li>
+          <li>옥용주 원장 — AI 시대, 직원을 대체하지 말고 에이전트로</li>
+          <li>이정우 병원장 — AI 시대, 기술보다 중요한 것은 사람 경영</li>
+          <li>QI 경진대회 · 보수교육 치과의사 4점 / 치과위생사 2점</li>
+        </ul>
+      </div>
+    </div>
+    <div class="conf-item">
       <div class="conf-year">2025</div>
       <div class="conf-body">
         <h4>디지털 전환의 시대, 치과 경영의 미래를 조망하다</h4>
@@ -5157,6 +5219,22 @@ body.menu-open .m-menu nav a:nth-child(7) { transition-delay: 0.38s; }
 
     <div class="acc-panel conf-timeline" id="confTimeline">
       <div class="conf-tl-head">Past Conferences · Most Recent First</div>
+      <div class="conf-item">
+        <div class="conf-year">2026</div>
+        <div class="conf-body">
+          <h4>From Before AI to After AI: Different Paths to Success</h4>
+          <p class="conf-meta">Nov 22, 2026 · Seoul St. Mary's Hospital Grand Hall (B1) · <a href="#/conf2026">Details →</a></p>
+          <ul class="conf-talks">
+            <li>Medical ethics and preventing medical disputes for dentists — attorney Hwang Jin-seob</li>
+            <li>The time AI gave back: what will we do with it? — Dr. Kim Sang-wan</li>
+            <li>How many AI staff does your practice have? — Dr. Kim Kyung-soo</li>
+            <li>A future-ready practice operating system using AI — Dr. Ryu Seong-hoon</li>
+            <li>In the AI era, don't replace staff — turn AI into agents — Dr. Ok Yong-ju</li>
+            <li>In the AI era, people management matters more than technology — Dr. Lee Jung-woo (Chicago Dental Hospital)</li>
+            <li>QI competition · 4 CE credits for dentists (incl. 2 mandatory) · 2 for dental hygienists</li>
+          </ul>
+        </div>
+      </div>
       <div class="conf-item">
         <div class="conf-year">2025</div>
         <div class="conf-body">
@@ -5755,6 +5833,22 @@ body.menu-open .m-menu nav a:nth-child(7) { transition-delay: 0.38s; }
     <div class="acc-panel conf-timeline" id="confTimeline">
     <div class="conf-tl-head">Past Conferences · Most Recent First</div>
     <div class="conf-item">
+      <div class="conf-year">2026</div>
+      <div class="conf-body">
+        <h4>From Before AI to After AI: Different Paths to Success</h4>
+        <p class="conf-meta">Nov 22, 2026 · Seoul St. Mary's Hospital Grand Hall · <a href="#/conf2026">Details →</a></p>
+        <ul class="conf-talks">
+          <li>Medical ethics &amp; dispute prevention — attorney Hwang Jin-seob</li>
+          <li>The time AI gave back — Dr. Kim Sang-wan</li>
+          <li>How many AI staff does your practice have? — Dr. Kim Kyung-soo</li>
+          <li>AI-powered practice operations — Dr. Ryu Seong-hoon</li>
+          <li>Don't replace staff — turn AI into agents — Dr. Ok Yong-ju</li>
+          <li>People management over technology — Dr. Lee Jung-woo</li>
+          <li>QI competition · CE credits: dentists 4 / hygienists 2</li>
+        </ul>
+      </div>
+    </div>
+    <div class="conf-item">
       <div class="conf-year">2025</div>
       <div class="conf-body">
         <h4>Charting the Future of Dental Management in the Age of Digital Transformation</h4>
@@ -6289,18 +6383,17 @@ body.menu-open .m-menu nav a:nth-child(7) { transition-delay: 0.38s; }
   <div class="aurora"><span class="a1"></span><span class="a2"></span><span class="a3"></span></div>
   <div class="grid-lines"></div>
   <div class="hero-inner">
-    <p class="kicker"><span class="dot"></span>2026 종합학술대회 · Save the Date</p>
+    <p class="kicker"><span class="dot"></span>2026년 11월 종합학술대회</p>
     <h1 class="conf-title" id="confTitle">
-      <span class="w">디지털</span> <span class="w">전환의</span> <span class="w">시대,</span><br>
-      <span class="w"><span class="hl coral" data-draw>AI와 데이터</span></span><span class="w">가</span> <span class="w">바꾸는</span><br>
-      <span class="w"><span class="hl" data-draw>치과의 <span class="big">미래</span></span></span>
+      <span class="w">AI</span> <span class="w">이전부터</span> <span class="w">AI</span> <span class="w">이후까지</span><br>
+      <span class="w"><span class="hl coral" data-draw>서로 다른</span></span> <span class="w"><span class="hl" data-draw>성공 <span class="big">방식</span></span></span>
     </h1>
-    <p class="conf-sub">환자경험과 조직 혁신을 중심으로, 데이터 기반의 지속가능한 치과경영. 그 새로운 패러다임을 함께 그립니다.</p>
+    <p class="conf-sub">잘되는 치과는 무엇이 다를까? 2027년을 잘 준비하고 싶은 여러분을 초대합니다.</p>
 
     <div class="hero-meta">
-      <span class="chip"><b>📅</b> 2026. 11. 22 (일) 10:00–17:00</span>
-      <span class="chip"><b>📍</b> 서울성모병원 지하 대강당</span>
-      <span class="chip accent"><b>✚</b> QI 경진대회 · 보수교육 4점</span>
+      <span class="chip"><b>📅</b> 2026. 11. 22 (일) 9:30–17:30</span>
+      <span class="chip"><b>📍</b> 서울성모병원 대강당(지하 1층)</span>
+      <span class="chip accent"><b>✚</b> QI 경진대회 · 보수교육 치과의사 4점 / 치과위생사 2점</span>
     </div>
 
     <div class="countdown" id="countdown" aria-label="개막까지 남은 시간">
@@ -6316,7 +6409,7 @@ body.menu-open .m-menu nav a:nth-child(7) { transition-delay: 0.38s; }
     <div class="hero-cta">
       <!-- ⚠️ 등록 페이지가 준비되면 아래 href="#" 를 실제 등록 링크로 교체하세요. -->
       <a class="btn-register" id="registerBtn" href="https://forms.gle/yCNN57f8XHo81hss7">사전등록 하기 <span>→</span></a>
-      <span class="cta-note">사전등록은 곧 오픈됩니다</span>
+      <span class="cta-note">등록비 5만원 · 카카오뱅크 7942-27-34895</span>
     </div>
   </div>
   <div class="scroll-hint">Scroll</div>
@@ -6326,54 +6419,109 @@ body.menu-open .m-menu nav a:nth-child(7) { transition-delay: 0.38s; }
 <section class="section">
   <p class="sec-label reveal">01 — Theme</p>
   <p class="theme-statement reveal">
-    치과는 지금, <span class="hl coral" data-draw>전환점</span> 위에 서 있습니다.
-    <span class="big">AI</span>와 <span class="big">데이터</span>가 진단과 상담, 경영과 조직을 다시 설계하는 시대 —
-    우리는 <span class="hl" data-draw>환자경험</span>과 <span class="hl" data-draw>지속가능한 경영</span>이라는 두 축으로
-    그 미래를 <span class="quote">읽어냅니다.</span>
+    <span class="big">AI</span> 이전에도, <span class="big">AI</span> 이후에도 잘되는 치과는 있습니다.
+    성공에는 <span class="hl coral" data-draw>하나의 정답</span>이 없습니다 —
+    여섯 명의 연자가 각자의 <span class="hl" data-draw>서로 다른 성공 방식</span>으로
+    <span class="quote">2027년을 준비하는 길</span>을 나눕니다.
   </p>
 
   <div class="info-strip">
     <div class="info-cell reveal">
       <div class="k">Date</div>
-      <div class="v">11.22<small>2026년 11월 22일 (일)<br>오전 10시 – 오후 5시</small></div>
+      <div class="v">11.22<small>2026년 11월 22일 (일)<br>오전 9시 30분 – 오후 5시 30분</small></div>
     </div>
     <div class="info-cell reveal">
       <div class="k">Venue</div>
-      <div class="v">서울성모병원<small>지하 대강당</small></div>
+      <div class="v">서울성모병원<small>대강당 (지하 1층)</small></div>
     </div>
     <div class="info-cell reveal">
       <div class="k">Credits</div>
-      <div class="v"><span class="mint">4점</span><small>치협 보수교육<br>(필수 2점 포함)</small></div>
+      <div class="v"><span class="mint">4점</span><small>치과의사 보수교육 (필수 2점 포함)<br>치과위생사 보수교육 2점</small></div>
     </div>
     <div class="info-cell reveal">
       <div class="k">Special</div>
-      <div class="v">QI<small>경진대회<br>동시 개최</small></div>
+      <div class="v">QI<small>경진대회<br>점심시간 동시 개최</small></div>
     </div>
   </div>
 </section>
 
-<!-- ===== 세부 연제 ===== -->
+<!-- ===== 프로그램 ===== -->
 <section class="section" style="padding-top:20px;">
-  <p class="sec-label reveal">02 — Sessions</p>
+  <p class="sec-label reveal">02 — Program</p>
 
-  <div class="topics-marquee" aria-hidden="true">
-    <span>AI 진단과 상담<i>✚</i>데이터 기반 의사결정<i>✚</i>환자 경험 혁신<i>✚</i>치과 조직관리<i>✚</i>법률·보험 리스크 관리<i>✚</i>디지털 전환 전략<i>✚</i>치과의사의 새로운 리더십<i>✚</i>AI 진단과 상담<i>✚</i>데이터 기반 의사결정<i>✚</i>환자 경험 혁신<i>✚</i>치과 조직관리<i>✚</i>법률·보험 리스크 관리<i>✚</i>디지털 전환 전략<i>✚</i>치과의사의 새로운 리더십<i>✚</i></span>
+  <div class="program">
+    <div class="prog-row brk">
+      <div class="pt"><span class="time">09:00~</span></div>
+      <div class="ptitle">접수 및 등록</div>
+    </div>
+    <div class="prog-row reveal">
+      <div class="pt"><span class="time">09:30~11:30</span><span class="ses">SESSION 01</span></div>
+      <div class="ptitle">치과의사의 의료윤리와 의료분쟁 예방 <span class="req">필수</span></div>
+      <div class="psp"><b>황진섭 변호사</b><small>법무법인 대련</small></div>
+    </div>
+    <div class="prog-row reveal">
+      <div class="pt"><span class="time">11:30~12:20</span><span class="ses">SESSION 02</span></div>
+      <div class="ptitle">AI가 돌려준 시간, 우리는 무엇을 할 것인가</div>
+      <div class="psp"><b>김상완 원장</b><small>삼아이치과의원 대표원장</small></div>
+    </div>
+    <div class="prog-row brk">
+      <div class="pt"><span class="time">12:20~13:30</span></div>
+      <div class="ptitle">점심시간 &amp; QI 경진대회</div>
+    </div>
+    <div class="prog-row reveal">
+      <div class="pt"><span class="time">13:30~14:20</span><span class="ses">SESSION 03</span></div>
+      <div class="ptitle">원장님 치과에는 AI 직원이 몇 명인가요?</div>
+      <div class="psp"><b>김경수 원장</b><small>김경수치과 원장</small></div>
+    </div>
+    <div class="prog-row brk">
+      <div class="pt"><span class="time">14:20~14:35</span></div>
+      <div class="ptitle">Break-Time</div>
+    </div>
+    <div class="prog-row reveal">
+      <div class="pt"><span class="time">14:35~15:25</span><span class="ses">SESSION 04</span></div>
+      <div class="ptitle">AI를 활용한 미래형 치과 운영 시스템</div>
+      <div class="psp"><b>류성훈 원장</b><small>밸런스치과 대표원장</small></div>
+    </div>
+    <div class="prog-row reveal">
+      <div class="pt"><span class="time">15:25~16:15</span><span class="ses">SESSION 05</span></div>
+      <div class="ptitle">AI 시대, 직원을 대체하지 말고 에이전트로</div>
+      <div class="psp"><b>옥용주 원장</b><small>내이처럼치과 대표원장</small></div>
+    </div>
+    <div class="prog-row brk">
+      <div class="pt"><span class="time">16:15~16:30</span></div>
+      <div class="ptitle">Break-Time</div>
+    </div>
+    <div class="prog-row reveal">
+      <div class="pt"><span class="time">16:30~17:20</span><span class="ses">SESSION 06</span></div>
+      <div class="ptitle">AI 시대, 기술보다 중요한 것은 사람 경영</div>
+      <div class="psp"><b>이정우 병원장</b><small>시카고치과병원</small></div>
+    </div>
+    <div class="prog-row brk">
+      <div class="pt"><span class="time">17:20~17:30</span></div>
+      <div class="ptitle">폐회식 및 시상</div>
+    </div>
   </div>
+</section>
 
-  <div class="topic-list">
-    <div class="topic reveal"><span class="no">01</span><span class="t">AI 진단과 상담</span><span class="en">AI Diagnosis</span></div>
-    <div class="topic reveal"><span class="no">02</span><span class="t">데이터 기반 의사결정</span><span class="en">Data-driven Decisions</span></div>
-    <div class="topic reveal"><span class="no">03</span><span class="t">환자 경험 혁신</span><span class="en">Patient Experience</span></div>
-    <div class="topic reveal"><span class="no">04</span><span class="t">치과 조직관리</span><span class="en">Organization</span></div>
-    <div class="topic reveal"><span class="no">05</span><span class="t">법률·보험 리스크 관리</span><span class="en">Risk Management</span></div>
-    <div class="topic reveal"><span class="no">06</span><span class="t">디지털 전환 전략</span><span class="en">Digital Transformation</span></div>
-    <div class="topic reveal"><span class="no">07</span><span class="t">치과의사의 새로운 리더십</span><span class="en">New Leadership</span></div>
-  </div>
-
-  <div class="teaser-note reveal">
-    <h3>세부 프로그램은 <span class="hl coral" data-draw>순차적으로</span> 공개됩니다</h3>
-    <p>연자와 시간표, 사전등록 안내가 확정되는 대로 이 페이지에서 업데이트됩니다.<br>가장 먼저 소식을 받아보려면 사전등록을 신청해 주세요.</p>
-    <a class="btn-register" href="https://forms.gle/yCNN57f8XHo81hss7" onclick="return window.__reg(event)">사전등록 하기 <span>→</span></a>
+<!-- ===== 등록 안내 ===== -->
+<section class="section" style="padding-top:20px;">
+  <p class="sec-label reveal">03 — Registration</p>
+  <div class="reg-grid">
+    <div class="reg-card reveal">
+      <div class="k">등록비</div>
+      <p>치과의사 <b>5만원</b> · 치과위생사 및 일반 <b>5만원</b></p>
+      <p class="note">* 대한치과의사협회 협회비 미납회원은 등록비 외 간접비 12만원이 추가됩니다.</p>
+    </div>
+    <div class="reg-card reveal">
+      <div class="k">입금 계좌</div>
+      <p><b>카카오뱅크 7942-27-34895</b></p>
+      <p class="note">예금주 임지나 (대한치과의료관리학회 재무이사)</p>
+    </div>
+    <div class="reg-card reveal">
+      <div class="k">접수 안내</div>
+      <p>www.kadap.org 홈페이지를 통해 등록하시거나 아래 버튼으로 사전등록을 신청해 주세요.</p>
+      <a class="btn-register" href="https://forms.gle/yCNN57f8XHo81hss7" onclick="return window.__reg(event)">사전등록 하기 <span>→</span></a>
+    </div>
   </div>
 </section>
 
@@ -8337,8 +8485,8 @@ KADA.confPage = function () {
     setTimeout(function () { el.classList.add("drawn"); }, 1400);
   });
 
-  // 카운트다운 (KST 기준 2026-11-22 10:00)
-  var target = new Date("2026-11-22T10:00:00+09:00").getTime();
+  // 카운트다운 (KST 기준 2026-11-22 09:30)
+  var target = new Date("2026-11-22T09:30:00+09:00").getTime();
   var els = {
     d: document.getElementById("cdDays"), h: document.getElementById("cdHours"),
     m: document.getElementById("cdMin"), s: document.getElementById("cdSec")
