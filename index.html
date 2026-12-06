@@ -2451,6 +2451,7 @@ body.menu-open .m-menu nav a:nth-child(7) { transition-delay: 0.38s; }
     transition: 0.3s;
   }
   .topbar.scrolled .mark { background: var(--deep); color: var(--mint); }
+  .topbar .mark.logo-image { display: block; width: 40px; height: 40px; background: transparent !important; border-radius: 0; object-fit: contain; }
   .topbar .home {
     font-size: 13.5px; font-weight: 700; padding: 8px 18px; border-radius: 999px;
     border: 1.5px solid currentColor; transition: 0.2s;
@@ -2695,6 +2696,7 @@ body.menu-open .m-menu nav a:nth-child(7) { transition-delay: 0.38s; }
   .topbar .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 15px; }
   .topbar .mark { width: 34px; height: 34px; border-radius: 10px; background: var(--mint); color: var(--deep-2); display: grid; place-items: center; font-family: var(--serif); font-weight: 900; font-size: 14px; transition: 0.3s; }
   .topbar.scrolled .mark { background: var(--deep); color: var(--mint); }
+  .topbar .mark.logo-image { display: block; width: 40px; height: 40px; background: transparent !important; border-radius: 0; object-fit: contain; }
   .topbar .home { font-size: 13.5px; font-weight: 700; padding: 8px 18px; border-radius: 999px; border: 1.5px solid currentColor; transition: 0.2s; }
   .topbar .home:hover { background: var(--coral); border-color: var(--coral); color: #fff; }
 
@@ -6183,7 +6185,7 @@ body.menu-open .m-menu nav a:nth-child(7) { transition-delay: 0.38s; }
 <template id="tpl-gallery">
 <header class="topbar" id="topbar">
   <a class="logo" href="#/">
-    <span class="mark">K</span>
+    <img class="mark logo-image" src="https://kadap.org/logo-new.png" alt="대한치과의료관리학회 로고">
     대한치과의료관리학회
   </a>
   <a class="home" href="#/">홈으로 ←</a>
@@ -6232,7 +6234,7 @@ body.menu-open .m-menu nav a:nth-child(7) { transition-delay: 0.38s; }
 </template>
 <template id="tpl-press">
 <header class="topbar" id="topbar">
-  <a class="logo" href="#/"><span class="mark">治</span> 대한치과의료관리학회</a>
+  <a class="logo" href="#/"><img class="mark logo-image" src="https://kadap.org/logo-new.png" alt="대한치과의료관리학회 로고"> 대한치과의료관리학회</a>
   <a class="home" href="#/">홈으로 ←</a>
 </header>
 
